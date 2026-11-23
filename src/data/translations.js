@@ -64,7 +64,7 @@ export const translations = {
       enter: "Enter the work",
       enterShort: "Enter",
       intro:
-        "Five works, from the API to the browser. Each one has its own page with the architecture, the decisions and the code.",
+        "Six works, from the API to the browser. Each one has its own page with the architecture, the decisions and the code.",
       seeAll: "See all the works",
       liveDemo: "See {name} live",
       live: "Running",
@@ -78,6 +78,7 @@ export const translations = {
         codeApi: "API code",
         codeFront: "Front-end code",
         codeSite: "Site code",
+        showcase: "Showcase",
       },
       chapter: "Chapter II",
       titlePre: "The",
@@ -264,7 +265,7 @@ export const translations = {
       enter: "Entrar na obra",
       enterShort: "Entrar",
       intro:
-        "Cinco obras, da API ao navegador. Cada uma tem sua página, com a arquitetura, as decisões e o código.",
+        "Seis obras, da API ao navegador. Cada uma tem sua página, com a arquitetura, as decisões e o código.",
       seeAll: "Ver todas as obras",
       liveDemo: "Ver o {name} ao vivo",
       live: "No ar",
@@ -278,6 +279,7 @@ export const translations = {
         codeApi: "Código da API",
         codeFront: "Código do front",
         codeSite: "Código do site",
+        showcase: "Vitrine do projeto",
       },
       chapter: "Capítulo II",
       titlePre: "As",

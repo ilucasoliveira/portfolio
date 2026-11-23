@@ -26,6 +26,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ilucasoliveira.dev/projetos" />
   </url>
   <url>
+    <loc>https://ilucasoliveira.dev/projetos/beyondpy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ilucasoliveira.dev/projetos/beyondpy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ilucasoliveira.dev/projetos/beyondpy?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ilucasoliveira.dev/projetos/beyondpy" />
+  </url>
+  <url>
+    <loc>https://ilucasoliveira.dev/projetos/beyondpy?lang=pt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ilucasoliveira.dev/projetos/beyondpy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ilucasoliveira.dev/projetos/beyondpy?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ilucasoliveira.dev/projetos/beyondpy" />
+  </url>
+  <url>
     <loc>https://ilucasoliveira.dev/projetos/mysoundprint</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://ilucasoliveira.dev/projetos/mysoundprint" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ilucasoliveira.dev/projetos/mysoundprint?lang=pt" />

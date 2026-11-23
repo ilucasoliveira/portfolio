@@ -16,7 +16,7 @@ The home page reads like a book, one chapter per section:
 | Opening            | Intro      | A veil splits open while a ring of Elvish script draws itself (once per session)                     |
 | Prologue           | Hero       | Rune rings glow and scale past the viewer over a night valley, runes fly toward the camera in 3D      |
 | I · The Architect  | About      | Portrait, story and an animated signature                                                             |
-| II · The Works     | Projects   | The four works as a row of stone arches, each opening its own page, and the way to all the works      |
+| II · The Works     | Projects   | The six works as a row of stone arches, each opening its own page, and the way to all the works      |
 | III · The Journey  | Experience | An illustrated map whose trail travels on its own through each stop of my career, then the timeline  |
 | V · Open a Channel | Contact    | Contact form and live API status                                                                      |
 | Epilogue           | Epilogue   | A wraith rises from the dark holding a glowing ring; the footer closes the scene                     |

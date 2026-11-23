@@ -50,6 +50,7 @@ export const WORKSHOP_TEXT = {
   },
 };
 
+const BEYONDPY = "beyondpy";
 const SOUNDPRINT = "mysoundprint";
 const ROTA = "rota151";
 const BOOKSHELF = "personal-library";
@@ -71,7 +72,7 @@ export const SCENES = [
               "My main language. Every API I have published is written in Python, from the routes to the tests.",
               "Minha linguagem principal. Todas as APIs que publiquei são escritas em Python, das rotas aos testes.",
             ),
-            used: [SOUNDPRINT, ROTA, BOOKSHELF, TRACKER, MOVIES],
+            used: [BEYONDPY, SOUNDPRINT, ROTA, BOOKSHELF, TRACKER, MOVIES],
           },
           {
             name: "SQL",
@@ -80,7 +81,7 @@ export const SCENES = [
               "To query and to check what the ORM actually sends to the database, and in the migrations of the PostgreSQL projects.",
               "Para consultar e conferir o que o ORM manda de fato para o banco, e nas migrações dos projetos com PostgreSQL.",
             ),
-            used: [SOUNDPRINT, ROTA, BOOKSHELF, TRACKER, MOVIES],
+            used: [BEYONDPY, SOUNDPRINT, ROTA, BOOKSHELF, TRACKER, MOVIES],
           },
           {
             name: "JavaScript",
@@ -90,7 +91,7 @@ export const SCENES = [
               "The browser side: the React interfaces of this portfolio and of My Own BookShelf.",
               "O lado do navegador: as interfaces em React deste portfólio e do My Own BookShelf.",
             ),
-            used: [BOOKSHELF],
+            used: [BEYONDPY, BOOKSHELF],
           },
           {
             name: "TypeScript",
@@ -115,7 +116,7 @@ export const SCENES = [
               "My framework for APIs: typed, validated and documented on its own. Every API of mine runs on it.",
               "Meu framework de APIs: tipado, validado e documentado sozinho. Todas as minhas APIs rodam nele.",
             ),
-            used: [SOUNDPRINT, ROTA, BOOKSHELF, TRACKER, MOVIES],
+            used: [BEYONDPY, SOUNDPRINT, ROTA, BOOKSHELF, TRACKER, MOVIES],
           },
           {
             name: "SQLAlchemy 2.0",
@@ -125,7 +126,7 @@ export const SCENES = [
               "The ORM of my APIs with a database, including async mode with asyncpg.",
               "O ORM das minhas APIs com banco, inclusive no modo assíncrono com asyncpg.",
             ),
-            used: [SOUNDPRINT, ROTA, BOOKSHELF, TRACKER, MOVIES],
+            used: [BEYONDPY, SOUNDPRINT, ROTA, BOOKSHELF, TRACKER, MOVIES],
           },
           {
             name: "Pydantic v2",
@@ -135,7 +136,7 @@ export const SCENES = [
               "Checks everything that goes in and out of the APIs: if the data does not match the model, the request never reaches the business rules.",
               "Confere tudo o que entra e sai das APIs: se o dado não bate com o modelo, a requisição nem chega na regra de negócio.",
             ),
-            used: [SOUNDPRINT, ROTA, BOOKSHELF, MOVIES],
+            used: [BEYONDPY, SOUNDPRINT, ROTA, BOOKSHELF, MOVIES],
           },
           {
             name: "Alembic",
@@ -145,7 +146,7 @@ export const SCENES = [
               "Database migrations versioned with the code. The rating column of My Own BookShelf changed type this way, without losing a single rating; in Rota151 a test fails if models and migrations drift.",
               "Migrações do banco versionadas com o código. A coluna de nota do My Own BookShelf mudou de tipo assim, sem perder nenhuma nota; na Rota151 um teste falha se modelos e migrações divergirem.",
             ),
-            used: [SOUNDPRINT, ROTA, BOOKSHELF],
+            used: [BEYONDPY, SOUNDPRINT, ROTA, BOOKSHELF],
           },
           {
             name: "JWT",
@@ -165,7 +166,7 @@ export const SCENES = [
               "Automated tests for the APIs, run on every push. Rota151 alone has 126 of them.",
               "Testes automáticos das APIs, rodando a cada push. Só a Rota151 tem 126.",
             ),
-            used: [SOUNDPRINT, ROTA, BOOKSHELF, TRACKER],
+            used: [BEYONDPY, SOUNDPRINT, ROTA, BOOKSHELF, TRACKER],
           },
         ],
       },
@@ -205,7 +206,7 @@ export const SCENES = [
               "Layouts, animations and themes written by hand, like the scenes on this page.",
               "Layouts, animações e temas escritos à mão, como as cenas desta página.",
             ),
-            used: [SOUNDPRINT, ROTA, BOOKSHELF],
+            used: [BEYONDPY, SOUNDPRINT, ROTA, BOOKSHELF],
           },
           {
             name: "Vitest + Playwright",
@@ -230,7 +231,7 @@ export const SCENES = [
               "The database of every API whose data has to last.",
               "O banco de todas as APIs cujos dados precisam durar.",
             ),
-            used: [SOUNDPRINT, ROTA, BOOKSHELF, TRACKER, MOVIES],
+            used: [BEYONDPY, SOUNDPRINT, ROTA, BOOKSHELF, TRACKER, MOVIES],
           },
           {
             name: "Redis",
@@ -265,7 +266,7 @@ export const SCENES = [
               "Starts the API, the database and the cache together with one command, the same on any machine.",
               "Sobe a API, o banco e o cache juntos com um comando, igual em qualquer máquina.",
             ),
-            used: [SOUNDPRINT, ROTA, TRACKER, MOVIES],
+            used: [BEYONDPY, SOUNDPRINT, ROTA, TRACKER, MOVIES],
           },
           {
             name: "Git",
@@ -285,7 +286,7 @@ export const SCENES = [
               "Continuous integration: lint, tests and build run on their own on every push, and the deploy only happens when they pass. In MySoundPrint it is also the hourly cron.",
               "Integração contínua: lint, testes e build rodam sozinhos a cada push, e o deploy só acontece se passarem. No MySoundPrint ainda é o cron de hora em hora.",
             ),
-            used: [SOUNDPRINT, ROTA, BOOKSHELF],
+            used: [BEYONDPY, SOUNDPRINT, ROTA, BOOKSHELF],
           },
           {
             name: "Poetry",
