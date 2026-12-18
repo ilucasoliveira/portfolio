@@ -148,7 +148,7 @@ This portfolio is a non-commercial fan tribute with no official connection to th
 
 ## ✦ Author
 
-**Lucas de Oliveira**, Junior Python Back-end Developer
+**Lucas de Oliveira**, Python Back-end Developer
 
 - Portfolio: [ilucasoliveira.dev](https://ilucasoliveira.dev)
 - GitHub: [@ilucasoliveira](https://github.com/ilucasoliveira)

@@ -1,9 +1,9 @@
 export const translations = {
   en: {
     meta: {
-      title: "Lucas de Oliveira · Junior Python Back-end Developer",
+      title: "Lucas de Oliveira · Python Back-end Developer",
       description:
-        "Junior Python back-end developer building REST APIs with FastAPI, PostgreSQL and Redis, with React interfaces when the project needs one. Projects running in production.",
+        "Python back-end developer building REST APIs with FastAPI, PostgreSQL and Redis, with React interfaces when the project needs one. Projects running in production.",
       projects: "Works · Lucas de Oliveira",
       projectsDescription:
         "The works of Lucas de Oliveira: REST APIs with FastAPI and interfaces with React, each with its architecture, decisions and code.",
@@ -34,7 +34,7 @@ export const translations = {
       close: "Close menu",
     },
     hero: {
-      eyebrow: "Junior Python Back-end Developer",
+      eyebrow: "Python Back-end Developer",
       tagline:
         "I build software with the precision of one who carves runes into stone: clean code, robust systems, and a journey told in every line.",
       ctaProjects: "View Projects",
@@ -202,9 +202,9 @@ export const translations = {
   },
   pt: {
     meta: {
-      title: "Lucas de Oliveira · Desenvolvedor Back-end Python Júnior",
+      title: "Lucas de Oliveira · Desenvolvedor Back-end Python",
       description:
-        "Desenvolvedor back-end Python júnior que constrói APIs REST com FastAPI, PostgreSQL e Redis, com interfaces em React quando o projeto pede. Projetos rodando em produção.",
+        "Desenvolvedor back-end Python que constrói APIs REST com FastAPI, PostgreSQL e Redis, com interfaces em React quando o projeto pede. Projetos rodando em produção.",
       projects: "Obras · Lucas de Oliveira",
       projectsDescription:
         "As obras de Lucas de Oliveira: APIs REST com FastAPI e interfaces com React, cada uma com sua arquitetura, decisões e código.",
@@ -235,7 +235,7 @@ export const translations = {
       close: "Fechar menu",
     },
     hero: {
-      eyebrow: "Desenvolvedor Back-end Python Júnior",
+      eyebrow: "Desenvolvedor Back-end Python",
       tagline:
         "Construo software com a precisão de quem talha runas em pedra: código limpo, sistemas robustos e uma jornada contada em cada linha.",
       ctaProjects: "Ver Projetos",
