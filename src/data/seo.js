@@ -12,14 +12,14 @@ export const SITE_URL = "https://ilucasoliveira.dev";
 // as imagens ficam em public/og (1200x630)
 const IMAGE_ALT = {
   en: {
-    home: "Lucas de Oliveira, Full Stack Python Developer, over the valley of Valinor at night",
+    home: "Lucas de Oliveira, Junior Python Back-end Developer, over the valley of Valinor at night",
     projects: "The works of Lucas de Oliveira over the white city of Gondolin",
     workshop: "The workshop of Lucas de Oliveira in the dwarf halls of Moria",
     inspirations: "The Shire, where the inspirations of this portfolio begin",
     project: (name) => `${name}, a work by Lucas de Oliveira, over the city of Gondolin`,
   },
   pt: {
-    home: "Lucas de Oliveira, Desenvolvedor Full Stack Python, sobre o vale de Valinor à noite",
+    home: "Lucas de Oliveira, Desenvolvedor Back-end Python Júnior, sobre o vale de Valinor à noite",
     projects: "As obras de Lucas de Oliveira sobre a cidade branca de Gondolin",
     workshop: "A oficina de Lucas de Oliveira nos salões dos anões de Moria",
     inspirations: "O Condado, onde começam as inspirações deste portfólio",

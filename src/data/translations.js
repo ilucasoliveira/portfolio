@@ -1,9 +1,9 @@
 export const translations = {
   en: {
     meta: {
-      title: "Lucas de Oliveira · Full Stack Python Developer",
+      title: "Lucas de Oliveira · Junior Python Back-end Developer",
       description:
-        "Full Stack Python developer building REST APIs with FastAPI, PostgreSQL and Redis, and modern web interfaces with React. Projects running in production.",
+        "Junior Python back-end developer building REST APIs with FastAPI, PostgreSQL and Redis, with React interfaces when the project needs one. Projects running in production.",
       projects: "Works · Lucas de Oliveira",
       projectsDescription:
         "The works of Lucas de Oliveira: REST APIs with FastAPI and interfaces with React, each with its architecture, decisions and code.",
@@ -34,7 +34,7 @@ export const translations = {
       close: "Close menu",
     },
     hero: {
-      eyebrow: "Full Stack Python Developer",
+      eyebrow: "Junior Python Back-end Developer",
       tagline:
         "I build software with the precision of one who carves runes into stone: clean code, robust systems, and a journey told in every line.",
       ctaProjects: "View Projects",
@@ -49,7 +49,7 @@ export const translations = {
       badgeLabel: "Years with Data",
       quote:
         "“Not everything solid makes noise as it is built: the firmest foundations are always the quietest.”",
-      p1: "I'm Lucas de Oliveira, a full stack developer who operates in the deep layers of software, where architecture matters as much as delivery. I work mainly with Python on the backend and modern interfaces on the front, always chasing a balance between robustness and simplicity.",
+      p1: "I'm Lucas de Oliveira, a back-end developer who operates in the deep layers of software, where architecture matters as much as delivery. I work mainly with Python on the backend and modern interfaces on the front, always chasing a balance between robustness and simplicity.",
       p2: "I'm currently pursuing a B.Sc. in Computer Science while building REST APIs and authentication systems that run in production. Every project I sign is treated like a narrative: a well-thought beginning, a consistent middle, and an ending that makes sense. Away from the keyboard, I'm driven by epic stories and the belief that great work starts with attention to detail.",
       tags: [
         "REST APIs",
@@ -90,7 +90,7 @@ export const translations = {
       mapStops: [
         { when: "Oct 2021", name: "Lett Digital" },
         { when: "Nov 2022", name: "Neogrid" },
-        { when: "Mar 2024", name: "UNIPAC" },
+        { when: "Mar 2024", name: "Computer Science" },
         { when: "May 2026", name: "EBAC" },
         { when: "2026", name: "Back-end Python" },
       ],
@@ -117,8 +117,8 @@ export const translations = {
       education: [
         {
           name: "B.Sc. in Computer Science",
-          school: "UNIPAC Barbacena",
-          period: "Mar 2024 - Dec 2027 (expected)",
+          school: "UNA",
+          period: "Expected Dec 2027",
         },
         {
           name: "Full Stack Python",
@@ -202,9 +202,9 @@ export const translations = {
   },
   pt: {
     meta: {
-      title: "Lucas de Oliveira · Desenvolvedor Full Stack Python",
+      title: "Lucas de Oliveira · Desenvolvedor Back-end Python Júnior",
       description:
-        "Desenvolvedor Full Stack Python que constrói APIs REST com FastAPI, PostgreSQL e Redis e interfaces web modernas com React. Projetos rodando em produção.",
+        "Desenvolvedor back-end Python júnior que constrói APIs REST com FastAPI, PostgreSQL e Redis, com interfaces em React quando o projeto pede. Projetos rodando em produção.",
       projects: "Obras · Lucas de Oliveira",
       projectsDescription:
         "As obras de Lucas de Oliveira: APIs REST com FastAPI e interfaces com React, cada uma com sua arquitetura, decisões e código.",
@@ -235,7 +235,7 @@ export const translations = {
       close: "Fechar menu",
     },
     hero: {
-      eyebrow: "Desenvolvedor Full Stack Python",
+      eyebrow: "Desenvolvedor Back-end Python Júnior",
       tagline:
         "Construo software com a precisão de quem talha runas em pedra: código limpo, sistemas robustos e uma jornada contada em cada linha.",
       ctaProjects: "Ver Projetos",
@@ -250,7 +250,7 @@ export const translations = {
       badgeLabel: "Anos com Dados",
       quote:
         "“Nem tudo que é sólido faz barulho ao ser construído: as fundações mais firmes são sempre as mais silenciosas.”",
-      p1: "Sou Lucas de Oliveira, desenvolvedor full stack que atua nas camadas profundas do software, onde a arquitetura importa tanto quanto a entrega. Trabalho principalmente com Python no backend e interfaces modernas no front, sempre buscando o equilíbrio entre robustez e simplicidade.",
+      p1: "Sou Lucas de Oliveira, desenvolvedor back-end que atua nas camadas profundas do software, onde a arquitetura importa tanto quanto a entrega. Trabalho principalmente com Python no backend e interfaces modernas no front, sempre buscando o equilíbrio entre robustez e simplicidade.",
       p2: "Atualmente curso Ciência da Computação enquanto construo APIs REST e sistemas de autenticação que rodam em produção. Cada projeto que assino é tratado como uma narrativa: um começo bem pensado, um meio consistente e um final que faz sentido. Fora do teclado, sou movido por histórias épicas e pela crença de que todo bom trabalho começa com atenção aos detalhes.",
       tags: [
         "APIs REST",
@@ -291,7 +291,7 @@ export const translations = {
       mapStops: [
         { when: "out/2021", name: "Lett Digital" },
         { when: "nov/2022", name: "Neogrid" },
-        { when: "mar/2024", name: "UNIPAC" },
+        { when: "mar/2024", name: "Ciência da Computação" },
         { when: "mai/2026", name: "EBAC" },
         { when: "2026", name: "Back-end Python" },
       ],
@@ -318,8 +318,8 @@ export const translations = {
       education: [
         {
           name: "Bacharelado em Ciência da Computação",
-          school: "UNIPAC Barbacena",
-          period: "mar/2024 - dez/2027 (previsto)",
+          school: "UNA",
+          period: "Previsão dez/2027",
         },
         {
           name: "Full Stack Python",
